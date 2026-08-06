@@ -1,9 +1,6 @@
-We think you’re gonna like it here.
+We will share setup file of oyna.store here.
 
-
-We think you’re gonna download it here.
-
-We will share our SDK(Software Development Kit) from here.
+We will share our Oyna.Store::SDK (Software Development Kit) from here.
 
 Thanks,
 Zeybek Games
